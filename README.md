@@ -1,8 +1,9 @@
 # Super-resolution of Quantum Dots
 
-This repository provides data and supplementary material for the paper **Universal super-resolution framework for imaging of quantum dots**, by Dominik Vašinka, Jaewon Lee, et al.
+This repository provides data and supplementary material for the paper: <br>
+Dominik Vašinka et al., Universal Computational Super-Resolution Framework for Imaging of Quantum Dots, ACS Nanoscience Au (2026)
 
-The preprint is available on [arXiv](https://doi.org/10.48550/arXiv.2502.18637).
+This publication is available at [ACS Nanoscience Au](https://doi.org/10.1021/acsnanoscienceau.5c00198).
 
 ## The repository structure:
 The "Data" directory contains the measured low-resolution camera images presented in the manuscript, which are to be processed by the deep learning model stored in the "Model" directory. <be>
