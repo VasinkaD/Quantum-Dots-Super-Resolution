@@ -1,7 +1,7 @@
 # Super-resolution of Quantum Dots
 
 This repository provides data and supplementary material for the paper: <br>
-Dominik Vašinka et al., Universal Computational Super-Resolution Framework for Imaging of Quantum Dots, ACS Nanoscience Au (2026)
+*Dominik Vašinka et al., Universal Computational Super-Resolution Framework for Imaging of Quantum Dots, ACS Nanoscience Au (2026)*
 
 This publication is available at [ACS Nanoscience Au](https://doi.org/10.1021/acsnanoscienceau.5c00198).
 
